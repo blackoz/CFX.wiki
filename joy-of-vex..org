@@ -12,13 +12,13 @@ Vex geo spreadsheet.gif
 ```python
 print "this is python"
 ```
-'''python
-print "this is python"
-'''
+
 Colour
 One of the easiest things you can do with vex is to set the colour of your geometry based on attributes. Try the following in the point wrangle text editor, hit control-enter (or command enter on OSX) after you finish typing to make Houdini execute the code:
 
-```@Cd = @N;```
+```vex
+@Cd = @N;
+```
 
 and
 
