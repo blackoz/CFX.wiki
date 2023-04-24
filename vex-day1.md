@@ -5,23 +5,24 @@
 
 `@Cd = @N;`
 
-# 그리고 
+그리고 
 `@Cd = @P;`
 
 Rotate/translate/scale via the transform sop, see values change.
 
 Joyofvex1 col.gif
 
-Attribute components
-@Cd is a vector, so is @P and @N, so its easy to assign them to each other, as the types are compatible.
+Attribute components(어트리뷰트 구성요소)
+@Cd is a 벡터이다, @P 와 @N도 그렇다. 그래서 그것들은 타입들이 서로 호환되기 때문에, 그것들을 서로 지정하기 쉽다.
 
 You can also refer to sub-components, so just the x component of @P for example, with the format @P.x:
+당신은 서브 구성요소들을, 예를 들어, @P의 오직 x 구성요소만, @P.x의 포맷으로 참조할수있다. 
 
- @Cd = @P.x;
+```@Cd = @P.x;```
 
-Same goes for @N:
+@N도 마찬가지 이다.
 
- @Cd = @N.y;
+`@Cd = @N.y;`
 
 Vex is doing a bit of hidden work for you, taking that float value (say 0.2), and converting it into a vector where each component is the same ( 0.2, 0.2, 0.2). Handy.
 
