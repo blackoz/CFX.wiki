@@ -9,7 +9,12 @@ Joyofvex basics.gif
 Being able to see your geometry attributes is important when using vex (and for Houdini in general). A quick way to do this is to split your viewport, then set the lower pane to be a geometry spreadsheet. A fast keyboard combo to do this is alt-] for the split, then alt-8 in the lower pane to load the geo spreadsheet. Do this, save it as your default desktop, you'll thank me later. :)
 
 Vex geo spreadsheet.gif
-
+```python
+print "this is python"
+```
+'''python
+print "this is python"
+'''
 Colour
 One of the easiest things you can do with vex is to set the colour of your geometry based on attributes. Try the following in the point wrangle text editor, hit control-enter (or command enter on OSX) after you finish typing to make Houdini execute the code:
 
