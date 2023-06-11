@@ -199,7 +199,7 @@ For example, if you set up a [Point geometry node](https://www.sidefx.com/docs/h
 …when you play back the animation, the points will jump about randomly, instead of smoothly moving up and down. This is because at each frame the network starts with the flat grid and then applies the random movement to it. The expression does not run on the geometry from the previous frame.
 
 # Quoting in HScript expressions
-Strings |
+## Strings 
 Text inside single quotes (') is not expanded. Text inside double quotes (") has variables expanded. A double-quoted string is considered one argument.
 
 A backslash character (\) escapes the next character. For example, to use double-quotes in a string:
@@ -208,39 +208,40 @@ A backslash character (\) escapes the next character. For example, to use double
 When a string doesn’t require variable expansion, use single quotes to speed up evaluation.
 
 If you have two quoted strings next to each other with no spaces, they are considered a single argument. In this example…
-
+```python
 set foo = "Hello world"
 echo '$foo='"$foo"
 $foo=Hello world
-…the echo command has one argument: '$foo=Hello world'.
--- | --
-Embedding |
+```
+…the echo command has one argument: /'$foo=Hello world/'.
+
+## Embedding 
 In the HScript command language, text inside backticks is evaluated as an expression. For example:
 
-echo `strlen("$foo")`
-Tip
-
-Scripting using the HScript command language is deprecated. You should use [Python](https://www.sidefx.com/docs/houdini/hom/index.html) instead.
+`echo `strlen("$foo")``
+>Tip
+>
+>Scripting using the HScript command language is deprecated. You should use [Python](https://www.sidefx.com/docs/houdini/hom/index.html) instead.
 
 The string parser cannot decode nested quotes such as in the following (horribly contrived) example:
 
-echo `system("echo `ls`")`
+`echo `system("echo `ls`")``
 …however, it is possible to accomplish this with very careful usage of backquotes (and sometimes multiple backquotes in a row) to protect quote symbols from various levels of evaluation:
 
-echo `system('echo \`ls\`')`
-HScript global variables
-Tip
+`echo `system('echo \`ls\`')``
+# HScript global variables
+>Tip
+>
+>Some global variables have equivalents that start with @ to match variables available in [VEX snippets](https://www.sidefx.com/docs/houdini/vex/snippets.html).
 
-Some global variables have equivalents that start with @ to match variables available in [VEX snippets](https://www.sidefx.com/docs/houdini/vex/snippets.html).
-
-Playback
-Note
-
-You can run into a precision issue when computing transforms based on the value of $FF (floating point frame number). With, say, 30 motion segments, each segment is 0.00138888 seconds. At frame 1800 of a long animation, the segment times will be numbers like 75.00138888888. If this is truncated to single precision anywhere in the pipeline, it would be rounding to something like 75.0014, which will create strobing.
-
-To fix precision issues with floating point frames, Houdini has always adjusted the precision of $FF. This messes up double precision evaluations, but we can’t now change the evaluation of $FF without significantly breaking compatibility.
-
-To avoid this issue, you can use $T (floating point time in seconds) instead. Replace $FF with $T * $FPS + 1 to fix the strobing.
+## Playback
+>Note
+>
+>You can run into a precision issue when computing transforms based on the value of $FF (floating point frame number). With, say, 30 motion >segments, each segment is 0.00138888 seconds. At frame 1800 of a long animation, the segment times will be numbers like 75.00138888888. If >this is truncated to single precision anywhere in the pipeline, it would be rounding to something like 75.0014, which will create strobing.
+>
+>To fix precision issues with floating point frames, Houdini has always adjusted the precision of $FF. This messes up double precision >evaluations, but we can’t now change the evaluation of $FF without significantly breaking compatibility.
+>
+>To avoid this issue, you can use $T (floating point time in seconds) instead. Replace $FF with $T * $FPS + 1 to fix the strobing.
 
 $
 
