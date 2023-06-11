@@ -148,11 +148,11 @@ The for loop in a multiline expression is similar to C’s:
 
 * for followed by parentheses (()) containing three expressions separated by semicolon (;) characters. For example (i = 0; i < 10; i++).
 
-** The first part inside the parentheses is executed before looping begins, usually to set the initial value of a looping variable.
+    * The first part inside the parentheses is executed before looping begins, usually to set the initial value of a looping variable.
 
-** The second part is evaluated each time through the loop. If the expression is true (non-zero), the loop exits.
+    * The second part is evaluated each time through the loop. If the expression is true (non-zero), the loop exits.
 
-** The third part is executed after each loop, usually to increment the looping variable.
+    * The third part is executed after each loop, usually to increment the looping variable.
 
 * A statement or block ({}) which is executed each time through the loop.
 
