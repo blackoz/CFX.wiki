@@ -16,7 +16,7 @@ i@npt = nearpoint(1, "box", @P); // finding closest point in "box" group(group f
 Sets a point attribute in a geometry.
 
 If you don’t know the attribute class ahead of time, use [setattrib](https://www.sidefx.com/docs/houdini/vex/functions/setattrib.html).
-```
+```python
 int  setpointattrib(int geohandle, string name, int point_num, <type>value, string mode="set")
 
 int  setpointattrib(int geohandle, string name, int point_num, <type>value[], string mode="set")
