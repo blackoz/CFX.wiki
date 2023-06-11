@@ -183,32 +183,23 @@ The while loop is also similar to C:
     return i;
 }
 ```
-<section class="heading  " fgid="4315" style="box-sizing: border-box; text-indent: 0px; margin: 1em 0px; color: rgb(0, 0, 0); font-family: &quot;Source Sans Pro&quot;, &quot;Noto Sans CJK JP&quot;, Arial, sans-serif; font-size: 15px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration-style: initial; text-decoration-color: initial;"><h2 class="label heading" id="tips" data-title="tips" fgid="4321" style="box-sizing: border-box; text-indent: 0px; font-family: &quot;Source Sans Pro&quot;, Arial, sans-serif; margin: 1.5em 0px 1em; line-height: 1em; font-size: 2rem; font-weight: 500;">Tips</h2><div id="tips-body" class="content" fgid="4328" style="box-sizing: border-box; text-indent: 0px;"><ul class="bullets" fgid="4334" style="box-sizing: border-box; text-indent: 0px; margin: 0px 0px 0px 2em; padding: 0px;"><li class="bullet  with-glyph" fgid="4340" style="box-sizing: border-box; text-indent: 0px; margin: 0px 0px 1em; line-height: 1.5em; break-inside: avoid; list-style: none; position: relative;"><p class="g" fgid="4346" style="box-sizing: border-box; text-indent: 0px; margin: 0px 0px 1em -2em; line-height: 1.5em; float: left; width: 2em;"><i class="fa fa-fw fa-tachometer" fgid="4352" style="box-sizing: border-box; text-indent: 0px; display: inline-block; font-style: normal; font-variant: normal; font-weight: normal; font-stretch: normal; line-height: 1; font-family: FontAwesome; font-size: inherit; text-rendering: auto; -webkit-font-smoothing: antialiased; width: 1.28571em; text-align: center;"></i></p><p class="label" glyph="fa-tachometer" fgid="4360" style="box-sizing: border-box; text-indent: 0px; margin: 1em 0px; line-height: 1.5em;">It’s easy to modify geometry in geometry nodes using HScript expressions and local variables in parameters. However, it’s much more efficient to modify geometry using a<span> </span><a href="https://www.sidefx.com/docs/houdini/vex/snippets.html" class="link   None" fgid="4367" style="box-sizing: border-box; text-indent: 0px; color: rgb(44, 123, 165); text-decoration: none;">VEX snippet</a><span> </span>in a node such as the<span> </span><a href="https://www.sidefx.com/docs/houdini/nodes/sop/pointwrangle.html" class="link   Node" fgid="4375" style="box-sizing: border-box; text-indent: 0px; color: rgb(44, 123, 165); text-decoration: none;">Point Wrangle</a><span> </span>or<span> </span><a href="https://www.sidefx.com/docs/houdini/nodes/sop/attribwrangle.html" class="link   Node" title="Runs a VEX snippet to modify attribute values." fgid="4383" style="box-sizing: border-box; text-indent: 0px; color: rgb(44, 123, 165); text-decoration: none;">Attribute Wrangle</a>.</p><div class="content" fgid="4391" style="box-sizing: border-box; text-indent: 0px; margin-bottom: 0px;"><p fgid="4397" style="box-sizing: border-box; text-indent: 0px; margin: 0px; line-height: 1.5em;">Future versions of Houdini will probably move toward encouraging use of VEX to modify geometry rather than parameter expressions.</p></div></li><li class="bullet  with-glyph" fgid="4404" style="box-sizing: border-box; text-indent: 0px; margin: 1em 0px; line-height: 1.5em; break-inside: avoid; list-style: none; position: relative;"><p class="g" fgid="4410" style="box-sizing: border-box; text-indent: 0px; margin: 0px 0px 1em -2em; line-height: 1.5em; float: left; width: 2em;"><i class="fa fa-fw fa-terminal" fgid="4416" style="box-sizing: border-box; text-indent: 0px; display: inline-block; font-style: normal; font-variant: normal; font-weight: normal; font-stretch: normal; line-height: 1; font-family: FontAwesome; font-size: inherit; text-rendering: auto; -webkit-font-smoothing: antialiased; width: 1.28571em; text-align: center;"></i></p><p class="label" glyph="fa-terminal" fgid="4424" style="box-sizing: border-box; text-indent: 0px; margin: 1em 0px; line-height: 1.5em;">You can check the value of an expression by choosing<span> </span><strong class="ui" fgid="4431" style="box-sizing: border-box; text-indent: 0px; font-weight: 600;">Window ▸ HScript Textport</strong><span> </span>and then typing:</p><div class="content" fgid="4439" style="box-sizing: border-box; text-indent: 0px; margin-bottom: 0px;"><div class="code-container" fgid="4445" style="box-sizing: border-box; text-indent: 0px; margin: 0px;"><pre class="syntax " fgid="4451" style="box-sizing: border-box; text-indent: 0px; font-family: &quot;Source Code Pro&quot;, monospace; padding: 0.5em; overflow: auto; line-height: 1rem; color: black; background-color: rgb(246, 246, 246); margin: 0px;"><span class="line" fgid="4457" style="box-sizing: border-box; text-indent: 0px;"><span class="nb" fgid="4463" style="box-sizing: border-box; text-indent: 0px; color: rgb(0, 170, 170);">echo</span> <span class="sb" fgid="4471" style="box-sizing: border-box; text-indent: 0px; color: rgb(170, 85, 0);">`expression`</span>
-</span></pre></div></div></li><li class="bullet  with-glyph" fgid="4479" style="box-sizing: border-box; text-indent: 0px; margin: 1em 0px; line-height: 1.5em; break-inside: avoid; list-style: none; position: relative;"><p class="g" fgid="4485" style="box-sizing: border-box; text-indent: 0px; margin: 0px 0px 1em -2em; line-height: 1.5em; float: left; width: 2em;"><i class="fa fa-fw fa-clock-o" fgid="4491" style="box-sizing: border-box; text-indent: 0px; display: inline-block; font-style: normal; font-variant: normal; font-weight: normal; font-stretch: normal; line-height: 1; font-family: FontAwesome; font-size: inherit; text-rendering: auto; -webkit-font-smoothing: antialiased; width: 1.28571em; text-align: center;"></i></p><p class="label" glyph="fa-clock-o" fgid="4499" style="box-sizing: border-box; text-indent: 0px; margin: 1em 0px; line-height: 1.5em;">Houdini always creates each frame “from scratch” using the “recipe” of the network. Expressions always operate on the values they get from the initial setup of the node,<span> </span><em fgid="4506" style="box-sizing: border-box; text-indent: 0px;">not</em><span> </span>from the previous frame.</p><div class="content" fgid="4514" style="box-sizing: border-box; text-indent: 0px; margin-bottom: 0px;"><p fgid="4520" style="box-sizing: border-box; text-indent: 0px; margin: 0px 0px 1em; line-height: 1.5em;">For example, if you set up a<span> </span><a href="https://www.sidefx.com/docs/houdini/nodes/sop/point.html" class="link   Node" fgid="4527" style="box-sizing: border-box; text-indent: 0px; color: rgb(44, 123, 165); text-decoration: none;">Point geometry node</a><span> </span>to add a random offset to the Y position of each point in a grid:</p>
-
-Position Y | @P.y + rand(@Frame * @ptnum)
--- | --
-
-
-</div></section>Tips
+# Tips
 It’s easy to modify geometry in geometry nodes using HScript expressions and local variables in parameters. However, it’s much more efficient to modify geometry using a [VEX snippet](https://www.sidefx.com/docs/houdini/vex/snippets.html) in a node such as the [Point Wrangle](https://www.sidefx.com/docs/houdini/nodes/sop/pointwrangle.html) or [Attribute Wrangle](https://www.sidefx.com/docs/houdini/nodes/sop/attribwrangle.html).
 
 Future versions of Houdini will probably move toward encouraging use of VEX to modify geometry rather than parameter expressions.
 
 You can check the value of an expression by choosing Window ▸ HScript Textport and then typing:
 
-echo `expression`
+echo \`expression\`\
 Houdini always creates each frame “from scratch” using the “recipe” of the network. Expressions always operate on the values they get from the initial setup of the node, not from the previous frame.
 
 For example, if you set up a [Point geometry node](https://www.sidefx.com/docs/houdini/nodes/sop/point.html) to add a random offset to the Y position of each point in a grid:
 
-Position Y
-
-@P.y + rand(@Frame * @ptnum)
+`**Position Y** @P.y + rand(@Frame * @ptnum)`
 …when you play back the animation, the points will jump about randomly, instead of smoothly moving up and down. This is because at each frame the network starts with the flat grid and then applies the random movement to it. The expression does not run on the geometry from the previous frame.
 
 Quoting in HScript expressions
-Strings
+Strings |
 Text inside single quotes (') is not expanded. Text inside double quotes (") has variables expanded. A double-quoted string is considered one argument.
 
 A backslash character (\) escapes the next character. For example, to use double-quotes in a string:
@@ -223,7 +214,7 @@ echo '$foo='"$foo"
 $foo=Hello world
 …the echo command has one argument: '$foo=Hello world'.
 
-Embedding
+Embedding |
 In the HScript command language, text inside backticks is evaluated as an expression. For example:
 
 echo `strlen("$foo")`
