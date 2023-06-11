@@ -198,7 +198,7 @@ For example, if you set up a [Point geometry node](https://www.sidefx.com/docs/h
 `**Position Y** @P.y + rand(@Frame * @ptnum)`
 …when you play back the animation, the points will jump about randomly, instead of smoothly moving up and down. This is because at each frame the network starts with the flat grid and then applies the random movement to it. The expression does not run on the geometry from the previous frame.
 
-Quoting in HScript expressions
+# Quoting in HScript expressions
 Strings |
 Text inside single quotes (') is not expanded. Text inside double quotes (") has variables expanded. A double-quoted string is considered one argument.
 
