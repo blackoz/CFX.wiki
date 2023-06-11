@@ -1,9 +1,16 @@
-`f@fval = 1.553;`\
-`i@ival = 100;`\
-`s@sval = "abc";`\
-`v@vval = set(3.0, 6.3, 1.4); // vector data`\
-`f[]@aval = array3.5, 2.5, 1.0, 6.0); // array data`\
+```
+f@fval = 1.553;\
+i@ival = 100;\
+s@sval = "abc";\
+v@vval = set(3.0, 6.3, 1.4); // vector data\
+f[]@aval = array3.5, 2.5, 1.0, 6.0); // array data\
 
+@P = rand(@P);
+@Cd = rand(@P);
+i@n = @primnum;
+i@fr = @frame;
+f@time = @Time;
+```
 # Overview
 Several nodes in Houdini let you write short VEX expressions or snippets of VEX code. For example, the Attrib Wrangle geometry nodes; Geometry Wrangle, and Gas Field Wrangle dynamics nodes, and particle dynamics nodes.
 
