@@ -1,6 +1,6 @@
 https://www.sidefx.com/docs/houdini/nodes/sop/groupcreate.html\
 https://www.sidefx.com/docs/houdini/vex/functions/setpointattrib.html\
-```c++
+```C++
 setpointattrib(0, "abc", @ptnum, 100);
 setpointgroup(0, "ptgroup", @ptnum, 1) //create group
 setpointgroup(0, "ptgroup", @ptnum, 0) // remove pt from group
