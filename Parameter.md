@@ -213,7 +213,7 @@ set foo = "Hello world"
 echo '$foo='"$foo"
 $foo=Hello world
 …the echo command has one argument: '$foo=Hello world'.
-
+-- | --
 Embedding |
 In the HScript command language, text inside backticks is evaluated as an expression. For example:
 
