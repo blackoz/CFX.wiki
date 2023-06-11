@@ -243,14 +243,10 @@ The string parser cannot decode nested quotes such as in the following (horribly
 >
 >To avoid this issue, you can use $T (floating point time in seconds) instead. Replace $FF with $T * $FPS + 1 to fix the strobing.
 
-$ | @ | Description
--- | --
-
-$FPS | | Playback speed in frames per second (as set with the Playbar controls).
-
-$FSTART
-
-Frame number of the first frame of animation (as set with the Playbar controls). $NFRAMES (the number of frames in the animation) = $FEND - $FSTART + 1.
+|$ | @ | Description|
+|-- | -- | --|
+|$FPS | | Playback speed in frames per second (as set with the Playbar controls).|
+|$FSTART| |Frame number of the first frame of animation (as set with the Playbar controls). $NFRAMES (the number of frames in the animation) = $FEND - $FSTART + 1.|
 
 $FEND
 
