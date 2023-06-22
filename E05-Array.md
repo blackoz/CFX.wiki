@@ -1,8 +1,8 @@
-'''python
+```python
 float fArry[] = {2.5, 1.6, 0.4};
 string sArray[] = {"A", "B", "c", "D"};
 vector vArray[] = {{0,1,2}, {3,4,5}};
-'''
+```
 
 `//when you use variable inside of array.`
 `float fval = 2.5;`
