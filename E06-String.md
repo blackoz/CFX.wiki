@@ -4,6 +4,51 @@ string val1 = "Hello Houdidni";
 string val2 = 'Cia Houdini';
 // access from the other node
 `details("../declare", "val1")`
+
+int ival = 40;
+float fval = 50.4;
+vector vval = set(1,2,3);
+string sval = "hours";
+
+string val1 = itoa(ival);
+string val2 = sprintf("%f", fval); // 32bit, in order to convert 64bit precision, go to bindings and VEX precision=>64bit.
+string val3 = sprintf("%f__%f__%s", vval, fval, sval)
+
+s@val = val1;
+s@val2 = val2;
+s@val3 = val3;
+
+// concaternate strings
+string val1 = "Hello";
+string val2 = "Houdini";
+
+string val = val1 + val2 + "," + val1;
+s@val = val;
+
+// string access, it's similar to array
+string val = "Hello Houdini";
+
+stirng val1 = val[6];
+string val2 = val[6:9];
+
+s@val1 = val1;
+s@val2 = val2;
+
+string vals[] = {"A", "B", "C", "D", "E"};
+
+string joinval = join(vals, ",");
+s@val1 = joinval;
+
+int val1index = find(joinval, "B");
+i@val1index = val1index;
+
+int val2index = find(vals, "B");
+i@val2index = val2index;
+
+string splitval[] = split(joinval, ",");
+s[]@splitval = splitval;
+
+i@val2len = len(vals);
 ```
 
 
