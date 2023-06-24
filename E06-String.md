@@ -42,7 +42,7 @@ Precision
 The precision can be specified by one or more decimal digits. Alternately, if an asterisk (*) is given, the width will be taken from the next value in the printf argument list.
 
 The different format characters supported are
-
+```python
 %g, %p, %c
 
 Print an integer float, vector, vector4, matrix3, matrix or string in “general” form.
@@ -72,7 +72,7 @@ Print an integer variable in octal.
 Print a percent sign (%).
 
 EXAMPLES
-```python
+
 printf("P = %g, dot(N, P) = %g, %d = %x\n", P, dot(N, P), ptnum, ptnum);
 printf("RGB = {%g,%g,%g}\n", clr.r, clr.g, clr.b);
 printf("P = %20s\n", "20 chars");
