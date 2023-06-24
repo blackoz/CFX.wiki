@@ -6,6 +6,20 @@ string val2 = 'Cia Houdini';
 `details("../declare", "val1")`
 ```
 
+
+# python escape characters
+\' | Single Quote | Try it »
+-- | -- | --
+\\ | Backslash | Try it »
+\n | New Line | Try it »
+\r | Carriage Return | Try it »
+\t | Tab | Try it »
+\b | Backspace | Try it »
+\f | Form Feed |  
+\ooo | Octal value | Try it »
+\xhh | Hex value |
+
+
 # detail expression function
 Returns the value of a detail attribute.
 
