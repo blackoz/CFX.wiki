@@ -1,9 +1,10 @@
+```python
 // declaring variable on the node.
 string val1 = "Hello Houdidni";
 string val2 = 'Cia Houdini';
 // access from the other node
 `details("../declare", "val1")`
-
+```
 
 # detail expression function
 Returns the value of a detail attribute.
