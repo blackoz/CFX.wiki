@@ -88,7 +88,7 @@ if(value > 0.25){
 }
 s@text += "not Returned\n";
 
-# End loop process with break
+// End loop process with break
 float vlaue = chf("vlaue");
 string text = "";
 
@@ -101,4 +101,56 @@ if(int i=0; i<10; i++){
 }
 s@text += text;
 
+// End loop iteration with continue
+float vlaue = chf("vlaue");
+string text = "";
+
+if(int i=0; i<10; i++){
+    if(i >= value * 10){
+        continue;
+    }
+    text += itoa(i) + "\n";
+}
+s@text += text;
+
+// Conditional with Attribute
+vector pos = set(@Time, 0, 0);
+int pt = addpoint(0, pos);
+
+float scale = 1.0;
+if(pos.x % 2.0 > 1.0){
+   scale = 2.0;
+}
+setpointattrib(0, "pscale", pt, scale);
+
+// Play with group
+if( inpointgroup(0, "g1", @ptnum) == 1){
+   @P.x += @Time;
+}
+if( inpointgroup(0, "g2", @ptnum) == 1){
+   @P.y += @Time;
+}
+if( inpointgroup(0, "g3", @ptnum) == 1){
+   @P.z += @Time;
+}
+
+// Conditional with Array
+for(int i=0; i<1000; i++){
+    vector pos = rand(i * 4.234);
+    int pt = addpoint(0, pos);
+    push(pts, pt);
+}
+float threshold = chf("threshold");
+
+for(int i=0; i<len(pts); i++){
+    int pt = pts[i];
+    float val = rand(i * 6.24);
+    if(val < threshold){
+        setpointattrib(0, "pscale", pt, 0.04);
+        setpointattrib(0, "Cd", pt, set(1, 0, 0));
+    }else{
+        setpointattrib(0, "pscale", pt, 0.005);
+        setpointattrib(0, "Cd", pt, set(1, 1, 0));  
+    }
+}      
 ```
