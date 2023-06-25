@@ -34,7 +34,7 @@ int values[] = array();
 for(int i=0; i<100; i++){
     append(values, i);
 }
-i[]@values = values;
+i@values = len(values);
 ```
 *len VEX function**
 Returns the length of an array.
@@ -62,7 +62,78 @@ EXAMPLES
 len("hello") == 5;
 len({ {1,0,0}, {0,1,0}, {0,0,1} }) == 9;
 len({0, 10, 20, 30}) == 4;
+```
 
+# exercise nearpoint
+https://www.sidefx.com/docs/houdini/vex/functions/nearpoint.html
+```python
+/ single point
+vector pos = point(1, "P", 0);
+int npt = nearpoint(0, pos);
+i@npt = npt;
+setpointattrib(0, "Cd", npt, set(1, 0, 0));
 
+/ near point with group filter
+vector pos = point(1, "P", 0);
+int npt = nearpoint(0, "@P.x>" + itoa(@ptnum), pos, chf("dist"));
+i@npt = npt;
+setpointattrib(0, "Cd", npt, set(1, 0, 0));
+```
+# exercise intersect
+[intersect](https://www.sidefx.com/docs/houdini/vex/functions/intersect.html)
+```python
+vector p;
+float u, v;
+int inter = intersect(1, @P, set(0, -10, 0), p, u, v);
+@P = p;
+i@inter = inter;
+```
 
+# User defined function
+```python
+void spiralPos(float ang, rad; vector pos){
+    vector newpos = pos + set(cos(ang), 0, sin(ang)) * rad;
+    int pt = addpoint(0, newpos);
+}
+
+vector pos = point(1, "P", 0);
+for(int i=0; i<100; i++){
+    spiralPos($PI * chf("ang") * i, i * chf("rad"), pos);
+}
+```
+
+# User defined ruturn function
+```python
+function vector spiralPos(float ang, rad; vector pos){
+    float val = ang % ($PI * 2)
+    if(val < $PI){
+        vector newpos = pos + set(cos(ang), 0, sin(ang)) * rad;
+        return newpos;
+    }else{
+        vector newpos = pos - set(cos(ang), 0, sin(ang)) * rad;
+        return newpos;
+    }
+}
+
+vector pos = point(1, "P", 0);
+for(int i=0; i<100; i++){
+    vector npos = spiralPos($PI * chf("ang") * i, i * chf("rad"), pos);
+    int pt = addpoint(0, npos);
+}
+```
+# Declare output parameter
+```python
+// to write data onto parameter, use export syntax.
+void spiralPos(float ang, rad; vector pos; export vector spos){
+    vector newpos = pos + set(cos(ang), 0, sin(ang)) * rad;
+    int pt = addpoint(0, newpos);
+}
+
+vector pos = point(1, "P", 0);
+for(int i=0; i<100; i++){
+    // declare variable to put the data on the parameter.
+    vector spos;
+    spiralPos($PI * chf("ang") * i, i * chf("rad"), pos, spos);
+    int pt = addpoint(0, spos);
+}
 ```
