@@ -137,3 +137,18 @@ for(int i=0; i<100; i++){
     int pt = addpoint(0, spos);
 }
 ```
+# import preinstalled functions
+```python
+#include "groom.h"
+adjustPrimLength(0, @primnum, @perimeter, min(@perimeter, chf("length")));
+```
+# import user defined functions
+```python
+#include "$HIP/include/spiral.h"
+
+vector pos = point(1, "P", 0);
+for(int i=0; i<100; i++){
+    // spiralPos is the user defined function
+    vector npos = spiralPos($PI * chf("ang") * i, i * chf("rad"), pos);
+    int pt = addpoint(0, npos);
+```
