@@ -1,20 +1,20 @@
-rand_removepoint1
+# rand_removepoint1
 
-// removes random point with certain probability 
-// run over points, create spare parameters
-removepoint(0, rand(@ptnum + ch("seed")) < ch("probability")?@ptnum:-1);
+`// removes random point with certain probability `
+`// run over points, create spare parameters`
+`removepoint(0, rand(@ptnum + ch("seed")) < ch("probability")?@ptnum:-1);`
  
 
-rand_removepoint2
+# rand_removepoint2
 
-// removes random point with certain probability 
-// run over points, create spare parameters
-float prob = chf('probability');
-float seed = chf('seed');
-float u = rand(set(@elemnum%666, @elemnum/666, seed));
-if (prob > u){
-removepoint(geoself(), @ptnum);
-}
+`// removes random point with certain probability `
+`// run over points, create spare parameters`
+`float prob = chf('probability');`
+`float seed = chf('seed');`
+`float u = rand(set(@elemnum%666, @elemnum/666, seed));`
+`if (prob > u){`
+`removepoint(geoself(), @ptnum);`
+`}`
  
 
 rand_removeprim1
