@@ -1,6 +1,6 @@
-# rand_removepoint1
 
 ```python
+# rand_removepoint1
 // removes random point with certain probability 
 // run over points, create spare parameters
 removepoint(0, rand(@ptnum + ch("seed")) < ch("probability")?@ptnum:-1);```
