@@ -2,7 +2,9 @@
 Returns the closest whole number to n. For vectors, this is done per-component.
 
 `float  rint(float n)`
-`<vector> rint(<vector>v)`
+`<vector> rint(<vector>v)`<br />    
+<br />    
+
 <br />    
    
    
