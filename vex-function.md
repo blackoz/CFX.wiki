@@ -10,6 +10,8 @@ Returns the closest whole number to n. For vectors, this is done per-component.
 Returns the number of points in the input or geometry file.
 
 `int  npoints(<geometry>geometry)`  
+  
+
 
 
 
