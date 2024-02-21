@@ -39,3 +39,13 @@ If the path starts with a /, Houdini will look for a parameter with that exact p
 ```
 <br />
 <br />  
+### hou.setPwd 
+Make the given node Houdini’s current node. This function is equivalent to hou.cd(node.path()).
+
+setPwd(node)
+
+This function will raise hou.ObjectWasDeleted if the parameter refers to a node that no longer exists in Houdini.
+
+This function will raise hou.NotAvailable if you call it from mplay.
+<br />
+<br /> 
