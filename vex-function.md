@@ -38,7 +38,6 @@ If the path starts with a /, Houdini will look for a parameter with that exact p
 <hou.Parm tx in /obj/geo1>
 ``` 
 <br />
-<br />
   
 ### hou.setPwd
 Make the given node Houdini’s current node. This function is equivalent to hou.cd(node.path()).
