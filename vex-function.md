@@ -15,7 +15,8 @@ Returns the number of points in the input or geometry file.
 Returns the number of primitives in the input or geometry file.
 
 `int  nprimitives(<geometry>geometry)`
-
+<br />
+<br />    
 ### hou.parm 
 Given a path string, return a Parm object. Return None if the path does not refer to a parameter.
 
@@ -23,17 +24,18 @@ parm(path) → [hou.Parm](http://127.0.0.1:4364/hom/hou/Parm.html) or None
 
 If the path starts with a /, Houdini will look for a parameter with that exact path. Otherwise, the Houdini searches relative to the current node path. For each occurrence of .. in the path, Houdini will move up one node from the current node location.
 
-`>>> node = hou.node("/obj").createNode("geo")`
-`>>> node.path()`
-`'/obj/geo1'`
-`>>> hou.parmTuple("/obj/geo1/t")`
-`<hou.ParmTuple t in /obj/geo1>`
-`>>> hou.parmTuple("/obj/geo1/t")[0]`
-`<hou.Parm tx in /obj/geo1>`
-`>>> hou.parm("/obj/geo1/tx")`
-`<hou.Parm tx in /obj/geo1>`
-`>>> hou.setPwd(node)`
-`>>> hou.parm("t")`
-`<hou.Parm tx in /obj/geo1>`
+```>>> node = hou.node("/obj").createNode("geo")
+>>> node.path()
+'/obj/geo1'
+>>> hou.parmTuple("/obj/geo1/t")
+<hou.ParmTuple t in /obj/geo1>
+>>> hou.parmTuple("/obj/geo1/t")[0]
+<hou.Parm tx in /obj/geo1>
+>>> hou.parm("/obj/geo1/tx")
+<hou.Parm tx in /obj/geo1>
+>>> hou.setPwd(node)
+>>> hou.parm("t")
+<hou.Parm tx in /obj/geo1>
+```
 <br />
 <br />  
