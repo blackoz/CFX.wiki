@@ -12,6 +12,9 @@ Returns the number of points in the input or geometry file.
 <br />
 <br />    
 ### nprimitives
+
+
+
 Returns the number of primitives in the input or geometry file.
 
 `int  nprimitives(<geometry>geometry)`
