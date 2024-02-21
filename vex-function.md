@@ -39,7 +39,7 @@ If the path starts with a /, Houdini will look for a parameter with that exact p
 ```
 <br />
 <br />  
-### hou.setPwd 
+### hou.setPwd
 Make the given node Houdini’s current node. This function is equivalent to hou.cd(node.path()).
 
 setPwd(node)
