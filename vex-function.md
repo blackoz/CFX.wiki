@@ -36,8 +36,7 @@ If the path starts with a /, Houdini will look for a parameter with that exact p
 >>> hou.setPwd(node)
 >>> hou.parm("t")
 <hou.Parm tx in /obj/geo1>
-```   
-
+``` 
 <br />
 <br />
   
