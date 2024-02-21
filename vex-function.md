@@ -82,3 +82,22 @@ Returns
 geohandle on success, or -1 on failure.
 
 If an attribute of the same name already exists, the function will try to convert it to the new type.
+<br />
+<br /> 
+### hou.attribType 
+Enumeration of geometry attribute types.
+
+Note that global attributes are also known as detail attributes.
+
+The type of data (e.g. int, float, string) is called the attribute data type, can correspond to [hou.attribData](http://127.0.0.1:4364/hom/hou/attribData.html).
+
+See [hou.Geometry.addAttrib()](http://127.0.0.1:4364/hom/hou/Geometry.html#addAttrib) and [hou.Attrib](http://127.0.0.1:4364/hom/hou/Attrib.html) for more information.
+
+VALUES
+hou.attribType.Point
+
+hou.attribType.Prim
+
+hou.attribType.Vertex
+
+hou.attribType.Global
