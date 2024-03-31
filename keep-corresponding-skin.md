@@ -1,4 +1,4 @@
-```
+`
 int match = -1;
 
 if(hasprimattrib(0, "objname") && hasprimattrib(1, "objname")) 
@@ -30,5 +30,5 @@ if(hasprimattrib(0, "shapeName") && hasprimattrib(1, "shapeName"))
         removeprim(0, i@primnum, 1);
     }
 }
-```
+`
 
