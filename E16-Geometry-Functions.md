@@ -1,5 +1,5 @@
 creating spiral
-```C++
+```C#
 // creating spiral.
 //int pt = addpoint(0, set(0, 0, 0));
 //setpointattrib(0, "pt", pt, pt);
