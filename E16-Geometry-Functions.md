@@ -98,3 +98,27 @@ if (@len < @rad){
     removeprim(0, @primnum, removepts);
 }
 ```
+making window from cube
+```C
+int pts[] = primpoints(0, @primnum);
+i[]@pts = pts;
+int npts[] = array();
+for(int i=0; i<len(pts); i++){
+    int pt = pts[i];
+    vector pos = point(0, "P", pt);
+    vector dir = (pos - @P) * chf("size");
+    
+    vector newpos = @P + dir;
+    int newpt = addpoint(0, newpos);
+    append(npts, newpt);
+}
+for(int i=0; i<len(pts); i++){
+    int pt1 = pts[i];
+    int pt2 = pts[(i+1) % len(pts)];
+    int pt3 = npts[(i+1) % len(pts)];
+    int pt4 = npts[i];
+    
+    int poly = addprim(0, "poly", pt1, pt2, pt3, pt4);
+}
+removeprim(0, @primnum, 1);
+```
