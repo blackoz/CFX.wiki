@@ -1,4 +1,5 @@
-```python
+creating spiral
+```c++
 // creating spiral.
 //int pt = addpoint(0, set(0, 0, 0));
 //setpointattrib(0, "pt", pt, pt);
@@ -18,7 +19,7 @@ for (int i=0; i<chi("num"); i++){
 }
 ```
 create polygon with provided points
-```
+```python
 float ang =chf("ang")*$PI * 2.0;
 int pt1 = addpoint(0, set(cos(ang), 0.0, sin(ang)));
 int pt2 = addpoint(0, set(cos(ang+radians(120.0)), 0.0, sin(ang+radians(120.0))));
