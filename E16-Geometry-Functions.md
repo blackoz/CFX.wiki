@@ -81,3 +81,11 @@ for (int i=0; i<num; i++){
 }
 int spiralcrv = addprim(0, "polyline", pts);
 ```
+delete points
+```C
+f@rad = chf("d");
+f@len = length(@P);
+if (@len < @rad){
+    removepoint(0, @ptnum);
+}
+```
