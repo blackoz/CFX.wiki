@@ -30,3 +30,25 @@ int poly = addprim(0, "poly", pt1, pt2, pt3);
 // add open polygon
 int polyline = addprim(0, "polyline", pt1, pt2, pt3, pt1);
 ```
+creating cone
+```C
+float rad = chf("rad");
+float height = chf("height");
+int num = chi("num");
+int pts[] = array();
+for(int i=0; i<num; i++){
+    float ang = $PI * 2.0 / num * i;
+    int pt = addpoint(0, set(cos(ang), 0.0, sin(ang))*rad);
+    append(pts, pt);
+}
+i[]@pts = pts;
+
+int cpt = addpoint(0, set(0, height, 0));
+
+for(int i=0; i<len(pts); i++){
+    int pt1 = pts[i];
+    int pt2 = pts[i+1 % len(pts)];
+    
+    int tri = addprim(0, "poly", cpt, pt1, pt2);
+}
+```
