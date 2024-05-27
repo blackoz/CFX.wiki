@@ -52,3 +52,10 @@ for(int i=0; i<len(pts); i++){
     int tri = addprim(0, "poly", cpt, pt1, pt2);
 }
 ```
+polyline
+```C
+int pt1 = addpoint(0, set(-1.0, chf("h1"), 0.0));
+int pt2 = addpoint(0, set(1.0, chf("h2"), 0.0));
+
+int polyline = addprim(0, "polyline", pt1, pt2);
+```
