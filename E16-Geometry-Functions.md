@@ -122,3 +122,27 @@ for(int i=0; i<len(pts); i++){
 }
 removeprim(0, @primnum, 1);
 ```
+list prims constaining the points
+```C
+int prims[] = pointprims(0, @ptnum);
+
+i[]@prims = prims;
+
+int pts[] = array();
+for(int i=0; i<len(prims); i++){
+    int prim = prims[i];
+    vector pos = prim(0, "P", prim);
+    
+    int pt = addpoint(0, pos);
+    append(pts, pt);
+    
+    removeprim(0, prim, 1);
+}
+
+for(int i=0; i<len(prims); i++){
+    int pt1 = pts[i];
+    int pt2 = pts[(i+1)%len(prims)];
+    int pt3 = @ptnum;
+    int poly = addprim(0, "poly", pt1, pt2, pt3);
+}
+```
