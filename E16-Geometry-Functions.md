@@ -17,3 +17,15 @@ for (int i=0; i<chi("num"); i++){
     int pt = addpoint(0, pos);
 }
 ```
+create polygon with provided points
+```
+float ang =chf("ang")*$PI * 2.0;
+int pt1 = addpoint(0, set(cos(ang), 0.0, sin(ang)));
+int pt2 = addpoint(0, set(cos(ang+radians(120.0)), 0.0, sin(ang+radians(120.0))));
+int pt3 = addpoint(0, set(cos(ang+radians(240.0)), 0.0, sin(ang+radians(240.0))));
+//https://www.sidefx.com/docs/houdini/vex/functions/addprim.html
+//add closed polygon
+int poly = addprim(0, "poly", pt1, pt2, pt3);
+// add open polygon
+int polyline = addprim(0, "polyline", pt1, pt2, pt3, pt1);
+```
