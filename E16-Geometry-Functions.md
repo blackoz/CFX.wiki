@@ -59,3 +59,25 @@ int pt2 = addpoint(0, set(1.0, chf("h2"), 0.0));
 
 int polyline = addprim(0, "polyline", pt1, pt2);
 ```
+spiral line
+```C
+float angle = chf("angle") * $PI;
+float steplen = chf("len");
+float height = chf("height");
+int num = chi("num");
+//create prim first and add vertex right after creating points
+//int spiralcrv = addprim(0, "polyline");
+int pts[] = array();
+for (int i=0; i<num; i++){
+    float x = cos(angle*i/num);
+    float y = height*i/num;
+    float z = sin(angle*i/num);
+    
+    vector pos = set(x, y, z) * steplen;
+    
+    int pt = addpoint(0, pos);
+    //addvertex(0, spiralcrv, pt); 
+    append(pts, pt);
+}
+int spiralcrv = addprim(0, "polyline", pts);
+```
