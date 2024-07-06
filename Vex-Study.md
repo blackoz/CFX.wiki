@@ -1,5 +1,5 @@
-how to make absolute path or relative path.
-ch expression
+how to make absolute path or relative path.  
+ch expression  
 https://www.sidefx.com/docs/houdini/expressions/ch.html
 chsop chennel string operator.
 on the channel
