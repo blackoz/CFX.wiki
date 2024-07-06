@@ -57,11 +57,11 @@ opparm -d /obj/geo1/transform1/ scale
 // clear hscript
 clear
 // set the value on the parameter that has reference and also change the parameter value referenced from. 
-opparm -r /obj/geo1/transform1 ty 5
+`opparm -r /obj/geo1/transform1 ty 5`
 // set the value with pending.
-opparm /obj/geo1/transform1 -v -p ty 5
+`opparm /obj/geo1/transform1 -v -p ty 5`
 // set the value with instantly
-opparm /obj/geo1/transform1 -v -i ty 5
+`opparm /obj/geo1/transform1 -v -i ty 5`
 
 
 
