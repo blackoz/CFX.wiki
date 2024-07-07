@@ -33,6 +33,6 @@ endif
 `distance(1, 1, 1, 0, 5, 8)` // distnace between two vectors
 `distance((1, 1, 1), (0, 5, 8))` // same thing as above
 `length(1, 4, 8)` //vector length
-`\`pythonexprs("hou.applicationVersionString()")` // string houdini python
+`(\)`pythonexprs("hou.applicationVersionString()")` // string houdini python
 `pythonexprf("hou.time()")` // float houdini python
 `point("../attribcreate1/", @ptnum, foo, 2)` // reference point attribute from another node.
