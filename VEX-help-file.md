@@ -16,5 +16,5 @@ if ($F--1) then
 else echo Not Frame One
 endif
 ```
-``substr(chs("shop_materialpath"), 5, 5)``
+`/`substr(chs("shop_materialpath"), 5, 5)/``
 
