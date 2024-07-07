@@ -20,8 +20,8 @@ endif
 `ifs (strlen(chs("shop_materialpath"))>0, "True", "False")` 
 `strreplace(chs("shop_materialpath"), "/", "_")` 
 `strmatch("*shop* *mat*", chs("shop_materialpath"))`  
-`strcasematch("*shop* *mat*", chs("shop_materialpath"))`  
-`padzero(5, $F) 
+`strcasematch("*shop* *mat*", chs("shop_materialpath"))`   
+`\`padzero(5, $F) 
 
 `centroid(opinputpath(".", 0), D_X)` // get x componet centroid from the node on first input from current node    
 `bbox(opinputpath(".", 0), D_XMIN)` // get x min value on bounding box  
@@ -33,6 +33,6 @@ endif
 `distance(1, 1, 1, 0, 5, 8)` // distnace between two vectors
 `distance((1, 1, 1), (0, 5, 8))` // same thing as above
 `length(1, 4, 8)` //vector length
-````pythonexprs("hou.applicationVersionString()")``` // string houdini python
+`\`pythonexprs("hou.applicationVersionString()")` // string houdini python
 `pythonexprf("hou.time()")` // float houdini python
 `point("../attribcreate1/", @ptnum, foo, 2)` // reference point attribute from another node.
