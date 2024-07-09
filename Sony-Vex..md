@@ -1,4 +1,4 @@
-```c
+```C
 int posprim;
 vector param_uv;
 float maxdist = 10;
