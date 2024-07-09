@@ -1,4 +1,4 @@
-```script
+```c++
 int posprim;
 vector param_uv;
 float maxdist = 10;
