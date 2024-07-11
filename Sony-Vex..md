@@ -37,4 +37,7 @@ hou.setDefaultColor(hou.colorItemType.StickyNote, hou.Color(1.0, 1.0, 1.0))
 hou.setDefaultColor(hou.colorItemType.StickyNoteText, hou.Color(1, 1, 0.0))
 # Network Boxes set to black
 hou.setDefaultColor(hou.colorItemType.NetworkBox, hou.Color(0.0, 0.0, 0.0))
+
+// getting delta
+v@delta = point(1, "P", @ptnum)-@P;
 ```
