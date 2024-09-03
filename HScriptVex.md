@@ -180,3 +180,6 @@ f@dampingratio // Damping reduces jitter by bleeding energy when evaluating the 
 f@stress // Estimate of work done by the constraint (updated by Vellum solver).
 s@constraint_tag // The name of the node which created the constraint.
 ```
+
+## Read Attribute from input
+f@myattrib = point(1, `foo`, @ptnum); == f@myattrib = @opinput1_foo;
