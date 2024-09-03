@@ -46,7 +46,7 @@ i@resx, i@resy, i@resz  //The resolution of the current volume.
 
 ## Common Geometry Attributes  
 Houdini knows to cast these to the appropriate data type.  
-
+```python
 // Int  
 @id         // A unique number that remains the same throughout a simulation.  
 
@@ -86,7 +86,7 @@ matrix2     2@name    // Four floating point values representing a 2D rotation m
 matrix3     3@name    // Nine floating point values representing a 3D rotation matrix or 2D transform matrix.  
 matrix      4@name    // Sixteen floating point values representing a 3D transform matrix.  
 string      s@name    // A string of characters.  
-  
+```  
 ## Channel Shortcut Syntax    
 This is used to hint at the data type of auto generated wrangle parameters.  
   
