@@ -17,7 +17,7 @@ VEX is the workhorse for geometry, volume and simulation processing in addition 
 
 ## Global Variables
 A list of variables available in wrangles. The type indicator isn't necessary, but included as a reminder.[3]
-```C++
+```C
 // Available in all SOP wrangles
 f@Frame     //The current floating frame number, equivalent to the $FF Hscript variable  
 f@Time      //The current time in seconds, equivalent to the $T Hscript variable  
