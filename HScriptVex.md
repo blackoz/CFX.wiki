@@ -17,7 +17,7 @@ VEX is the workhorse for geometry, volume and simulation processing in addition 
 
 ## Global Variables
 A list of variables available in wrangles. The type indicator isn't necessary, but included as a reminder.[3]
-
+```C++
 // Available in all SOP wrangles
 f@Frame     //The current floating frame number, equivalent to the $FF Hscript variable  
 f@Time      //The current time in seconds, equivalent to the $T Hscript variable  
@@ -73,7 +73,7 @@ Houdini knows to cast these to the appropriate data type.
 // String  
 @name       // A unique name identifying which primitives belong to which piece.  Also used to label volumes.  
 @instance   // Path of an object node to be instanced at render time.  
-  
+```  
 ## Specifying VEX Data Types    
 The following characters are used to cast to the corresponding data type.  
   
