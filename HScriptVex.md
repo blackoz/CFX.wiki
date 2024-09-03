@@ -17,7 +17,7 @@ VEX is the workhorse for geometry, volume and simulation processing in addition 
 
 ## Global Variables
 A list of variables available in wrangles. The type indicator isn't necessary, but included as a reminder.[3]
-```C
+```C++
 // Available in all SOP wrangles
 f@Frame     //The current floating frame number, equivalent to the $FF Hscript variable  
 f@Time      //The current time in seconds, equivalent to the $T Hscript variable  
@@ -43,10 +43,10 @@ v@center                //The center of the current volume.
 v@dPdx, v@dPdy, v@dPdz  //These vectors store the change in P that occurs in the x, y, and z voxel indices.  
 i@ix, i@iy, i@iz        //Voxel indices. For dense volumes (non-VDB) these range from 0 to resolution-1.  
 i@resx, i@resy, i@resz  //The resolution of the current volume.  
-
+```
 ## Common Geometry Attributes  
 Houdini knows to cast these to the appropriate data type.  
-```C
+```C++
 // Int  
 @id         // A unique number that remains the same throughout a simulation.  
 
@@ -76,7 +76,7 @@ Houdini knows to cast these to the appropriate data type.
 ```  
 ## Specifying VEX Data Types    
 The following characters are used to cast to the corresponding data type.  
-  
+```C++  
 float       f@name    // Floating point scalar values.  
 vector2     u@name    // Two floating point values. Could be used to store 2D positions.  
 vector3     v@name    // Three floating point values. Usually positions, directions, normals, UVW or colors.  
@@ -103,7 +103,7 @@ vector(chramp('c', x)); // RGB Ramp
 ```  
 ## DOP Vellum Point Attributes  
 Vellum geometry is also considered particles, so all of POP Attributes listed above apply.  
-```C  
+```C++  
 i@isgrain           // A value of 1 causes the particle to behave as grains, 0 behaves as cloth.  
 f@attractionweight  // How much the particles will naturally stick together when close, zero disables clumping.  
 f@friction          // How much to scale the static friction.  
@@ -153,7 +153,7 @@ i@volume            // compare against the Pressure constraint’s restlength va
 ```  
 ## DOP Vellum Constraint Attribute  
 There are many types of constraints, so the meaning of these variables is often dependent on the constraint type. They usually live on the primitive.  
-```C  
+```C++  
 s@type // Type of the constraint.  
 s@type = 'distance' // Each edge in the display geometry is turned into a distance constraint maintaining that edge length.  
 s@type = 'stitch' // Stitch points within the same geometry together using distance constraints. The points do not need to actually be connected by geometry. This is useful for keeping jackets closed or preventing pockets from flapping
