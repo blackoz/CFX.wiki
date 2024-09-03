@@ -46,7 +46,7 @@ i@resx, i@resy, i@resz  //The resolution of the current volume.
 
 ## Common Geometry Attributes  
 Houdini knows to cast these to the appropriate data type.  
-```python
+```C
 // Int  
 @id         // A unique number that remains the same throughout a simulation.  
 
@@ -89,7 +89,7 @@ string      s@name    // A string of characters.
 ```  
 ## Channel Shortcut Syntax    
 This is used to hint at the data type of auto generated wrangle parameters.  
-  
+```C++  
 ch('flt1');             // Float  
 chf('flt2');            // Float  
 chi('int');             // Integer  
@@ -100,10 +100,10 @@ ch4('m4');              // 4x4 Matrix
 chs('str');             // String  
 chramp('r', x);         // Spline Ramp  
 vector(chramp('c', x)); // RGB Ramp  
-  
+```  
 ## DOP Vellum Point Attributes  
 Vellum geometry is also considered particles, so all of POP Attributes listed above apply.  
-  
+```C  
 i@isgrain           // A value of 1 causes the particle to behave as grains, 0 behaves as cloth.  
 f@attractionweight  // How much the particles will naturally stick together when close, zero disables clumping.  
 f@friction          // How much to scale the static friction.  
@@ -150,10 +150,10 @@ s@patchname         // Identifies each generated patch in a simulation so it can
 v@pressuregradient  // a vector pointing outwards along the direction of greatest volume gain.  
 i[]@volumepts       // contains array of the points needed to compute the volume attribute.  
 i@volume            // compare against the Pressure constraint’s restlength value.  
-  
+```  
 ## DOP Vellum Constraint Attribute  
 There are many types of constraints, so the meaning of these variables is often dependent on the constraint type. They usually live on the primitive.  
-  
+```C  
 s@type // Type of the constraint.  
 s@type = 'distance' // Each edge in the display geometry is turned into a distance constraint maintaining that edge length.  
 s@type = 'stitch' // Stitch points within the same geometry together using distance constraints. The points do not need to actually be connected by geometry. This is useful for keeping jackets closed or preventing pockets from flapping
@@ -179,3 +179,4 @@ f@restlengthorig
 f@dampingratio // Damping reduces jitter by bleeding energy when evaluating the constraint. Too much damping can prevent the constraint from being satisfied. Values less than 1 must be used.
 f@stress // Estimate of work done by the constraint (updated by Vellum solver).
 s@constraint_tag // The name of the node which created the constraint.
+```
