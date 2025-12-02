@@ -1,3 +1,6 @@
+point blendshape.
+@P = lerp($P, opinput1_P, @mask);
+
 $F frame number
 $FF frame nubmer with float
 @Frame frame number
