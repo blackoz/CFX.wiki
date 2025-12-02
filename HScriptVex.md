@@ -1,6 +1,9 @@
 point blendshape.
 @P = lerp($P, opinput1_P, @mask);
 
+turn off value after start frame.
+fit($FF, $FSTART, ($FSTART+10), 1, 0)
+
 $F frame number
 $FF frame nubmer with float
 @Frame frame number
