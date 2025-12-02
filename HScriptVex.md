@@ -5,15 +5,15 @@ turn off value after start frame.
 fit($FF, $FSTART, ($FSTART+10), 1, 0)
 
 
-`vector pos1 = {0, 0, 0};`
-`vector pos2 = {5, 0, 0};`
+vector pos1 = {0, 0, 0};
+vector pos2 = {5, 0, 0};
 
-`// Get the current frame number and normalize it to a 0-1 range`
-`// This will be our interpolation amount`
-`float amount = fit($F, $FSTART, $FEND, 0, 1);`
+// Get the current frame number and normalize it to a 0-1 range
+// This will be our interpolation amount
+float amount = fit($F, $FSTART, $FEND, 0, 1);
 
-`// Linearly interpolate between pos1 and pos2 based on the amount`
-`v@P = lerp(pos1, pos2, amount);`
+// Linearly interpolate between pos1 and pos2 based on the amount
+v@P = lerp(pos1, pos2, amount);
 
 
 $F frame number
