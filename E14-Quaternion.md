@@ -1,9 +1,11 @@
 ### Declare Quaternion
+```python
 float angle = radians(chf("ang"));
 vector axis = normalize(chv("axis"));
 vector4 val = quaternion(angle, axis);
 
 p@Val = val;
+```
 
 ### Rotate with Quaternion
 ```python
