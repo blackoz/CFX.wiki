@@ -16,3 +16,14 @@ vector4 rotQuat = quaternion(angle, axis);
 
 @N = qrotate(rotQuat, @N);
 ```
+
+### Rotate Object
+# Rotate Object based on the axis from second input
+```python
+float angle = radians(chf("ang"));
+vector axis = normalize(point(1, "P", 1));
+v@axis = axis;
+vector4 rotQuat = quaternion(angle, axis);
+
+@P = qrotate(rotQuat, @P);
+```
