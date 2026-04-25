@@ -18,7 +18,7 @@ vector4 rotQuat = quaternion(angle, axis);
 ```
 
 ### Rotate Object
-# Rotate Object based on the axis from second input
+#### Rotate Object based on the axis from second input
 ```python
 float angle = radians(chf("ang"));
 vector axis = normalize(point(1, "P", 1));
